@@ -1,0 +1,5 @@
+{
+  "name": "CampAssign Pro",
+  "description": "An intelligent camper activity assignment tool that optimizes for preference and capacity using Gemini-powered parsing and robust allocation algorithms.",
+  "requestFramePermissions": []
+}
